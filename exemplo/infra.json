@@ -1,0 +1,12 @@
+{
+  "declarado": [
+    {"tipo": "bucket", "nome": "backups", "campos": {"publico": false, "criptografia": "aes256"}},
+    {"tipo": "servico", "nome": "api", "campos": {"replicas": 3, "imagem": "api:1.5.0"}},
+    {"tipo": "banco", "nome": "principal", "campos": {"versao": "15.4", "tamanho": "db.m5.large"}}
+  ],
+  "observado": [
+    {"tipo": "bucket", "nome": "backups", "campos": {"publico": true, "criptografia": "aes256"}},
+    {"tipo": "servico", "nome": "api", "campos": {"replicas": 5, "imagem": "api:latest"}},
+    {"tipo": "banco", "nome": "principal", "campos": {"versao": "15.4", "tamanho": "db.m5.xlarge"}}
+  ]
+}
