@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+<rect width="192" height="192" rx="28" fill="#0d141c"/>
+<circle cx="96" cy="92" r="66" fill="#16222c" stroke="#c9a44a" stroke-width="4"/>
+<text x="96" y="48" text-anchor="middle" font-family="serif" font-size="22" font-weight="bold" fill="#ff6b5e">N</text>
+<polygon points="138,128 86,100 104,82" fill="#d43a2e"/>
+<line x1="96" y1="92" x2="62" y2="58" stroke="#e6ddc4" stroke-width="8"/>
+<circle cx="96" cy="92" r="9" fill="#c9a44a"/>
+<text x="96" y="182" text-anchor="middle" font-family="monospace" font-size="17" fill="#e6ddc4">771</text>
+</svg>
