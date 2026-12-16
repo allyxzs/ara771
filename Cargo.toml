@@ -1,0 +1,18 @@
+[package]
+name = "ara771"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 771 Drift Detector — infra real divergindo do código, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara771"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara771"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
